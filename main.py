@@ -2,6 +2,8 @@ import Function
 import time
 
 now = time.strftime('%b %d, %Y %H: %M: %S')
+print('the time is below')
+print(now)
 print('it is currently', now)
 
 while True:
